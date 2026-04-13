@@ -1,0 +1,8 @@
+{
+  "model": "autogluon",
+  "features": "raw_text",
+  "in_domain_acc": 0.9073333333333333,
+  "oos_f1": 0.09695817490494296,
+  "train_time_sec": 837.2953150000103,
+  "n_test": 5500
+}

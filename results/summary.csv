@@ -1,0 +1,2 @@
+model,features,in_domain_acc,oos_f1
+h2o,embeddings,0.7135555555555556,0.37873357228195936

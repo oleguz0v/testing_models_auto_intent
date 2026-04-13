@@ -1,0 +1,9 @@
+{
+  "model": "h2o",
+  "features": "embeddings",
+  "in_domain_acc": 0.7135555555555556,
+  "oos_f1": 0.37873357228195936,
+  "train_time_sec": 1225.838183999993,
+  "n_test": 5500,
+  "used_fallback": false
+}
